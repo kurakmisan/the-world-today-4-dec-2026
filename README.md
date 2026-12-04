@@ -40,8 +40,8 @@ that day, in any time zone):
 ## Tests (run by the builder)
 
 - `python3 ../gen_image.py` twice → identical sha256
-  (`5b8c2bb0008c642d822a022bcf9a047e42e2aa13f7d8d3a7c9cb70da9b8ac1ab`),
-  269,633 bytes.
+  (`4cb647c0b09f86da26bc4c8af9efb416936b5059c1b5938af72dcfcced0ea245`),
+  269,692 bytes.
 - `MAKEFUN_OUTPUT_DIR=<dir> python3 main.py` → exit 0, output byte-identical.
 - Negative: COM segment removed → exit 1, no output written.
 - Negative: COM segment corrupted → exit 1, no output written.
