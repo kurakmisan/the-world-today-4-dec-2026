@@ -41,8 +41,8 @@ reported that day); the sixth, India's quota bills, was voted on Thursday
 ## Tests (run by the builder)
 
 - `python3 ../gen_image.py` twice → identical sha256
-  (`bf536c9b8e64c84e20813be34b9fc2bcb9384684ba0c1fb3fff3a2456275d1f9`),
-  271,685 bytes.
+  (`dfdec090416da0645134002ad2a5437620bba47ceb18add391bbf0f1bf1b16ff`),
+  271,594 bytes.
 - `MAKEFUN_OUTPUT_DIR=<dir> python3 main.py` → exit 0, output byte-identical
   (also creates a missing output dir).
 - Negative: COM segment removed → exit 1, no output written.

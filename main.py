@@ -18,7 +18,7 @@ SRC = os.path.join(HERE, "entry.png")
 ALT_TEXT = (
     "THE WORLD TODAY - Friday 4 December 2026. Six stories. "
     "1. USA MARKETS - Bitcoin falls 9.2 percent in 24 hours to $53,730 "
-    "after Thursday's 14 percent plunge to about $51,000, its lowest since "
+    "after Thursday's 14 percent plunge to about $51,300, its lowest since "
     "August 2024, on the NSA and tech firms' AI encryption warning; about "
     "$200 billion wiped off crypto. Sources: CNN, BACOOR. "
     "2. USA JUSTICE - Supreme Court weighs an emergency plea to halt Nidal "
