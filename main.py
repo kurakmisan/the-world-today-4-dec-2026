@@ -24,10 +24,10 @@ ALT_TEXT = (
     "2. USA JUSTICE - Supreme Court weighs an emergency plea to halt Nidal "
     "Hasan's firing-squad execution, set for Saturday 5 December, 1pm CT; "
     "the first US military execution since 1961. Sources: USA Today, CNN. "
-    "3. AUSTRALIA POLITICS - Victoria's new Coalition ministry is sworn in "
-    "today; Jess Wilson, 36, is the state's youngest premier and first "
-    "woman in the role; the Greens become official opposition, a first in "
-    "Australian history. Source: The Guardian. "
+    "3. AUSTRALIA POLITICS - The rest of Victoria's new Coalition ministry "
+    "is sworn in today; Jess Wilson, 36, is the state's youngest premier "
+    "and first woman elected premier; the Greens become official "
+    "opposition, a first in Australian history. Source: The Guardian. "
     "4. SWITZERLAND SPORT - Chess: World Championship Game 9 today, "
     "15:00 CET, Geneva; Sindarov leads Gukesh 5-3 after the Game 8 draw; "
     "the challenger needs 2.5 more points. Source: Chess.com. "
@@ -99,6 +99,7 @@ def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if not out_dir:
         fail("MAKEFUN_OUTPUT_DIR is not set")
+    os.makedirs(out_dir, exist_ok=True)
     out_path = os.path.join(out_dir, "entry.png")
     with open(out_path, "wb") as f:
         f.write(data)

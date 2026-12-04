@@ -12,17 +12,18 @@ a 2-line headline, a 3-line body, a one-line key stat, and a source line.
 The Bitcoin tile carries a LEAD ribbon. The footer lists all sources and
 notes the artwork is original, drawn with code — no photos.
 
-The six stories (all events of Friday 4 December 2026, or first reported
-that day, in any time zone):
+The six stories — five are events of Friday 4 December 2026 (or first
+reported that day); the sixth, India's quota bills, was voted on Thursday
+3 December and leads Friday's papers, and its tile carries the date:
 
 | # | Region · Field | Story |
 |---|----------------|-------|
 | 1 | USA · Markets | Bitcoin falls 9.2% in 24h to $53,730 after Thursday's 14% plunge to ~$51,000 — lowest since Aug 2024 — on the NSA + tech firms' AI/encryption warning; ~$200bn wiped off crypto. Sources: CNN, BACOOR. |
 | 2 | USA · Justice | Supreme Court weighs an emergency plea to halt Nidal Hasan's firing-squad execution, set Sat 5 Dec, 1pm CT — first US military execution since 1961. Sources: USA Today, CNN. |
-| 3 | Australia · Politics | Victoria's new Coalition ministry sworn in Friday morning; Jess Wilson, 36, youngest premier and first woman in the role; Greens become official opposition — a first in Australian history. Source: The Guardian. |
+| 3 | Australia · Politics | The rest of Victoria's new Coalition ministry is sworn in Friday morning; Jess Wilson, 36, youngest premier and first woman elected premier; Greens become official opposition — a first in Australian history. Coalition projected 71 of 88, Labor 2. Source: The Guardian. |
 | 4 | Switzerland · Sport | World Championship Game 9 today, 15:00 CET, Geneva; Sindarov leads Gukesh 5–3 after the Game 8 draw; challenger needs 2½ more points. Source: Chess.com. |
 | 5 | Australia · Weather | Early-summer heatwave peaks Friday, past 40°C in every mainland state, with total fire bans and extreme warnings. Source: Bureau of Meteorology. |
-| 6 | India · Politics | Parliament clears three bills tying 33% women's reservation to redrawn seats (Rajya Sabha 177–65); Lok Sabha grows to 850; 14 states must ratify. The vote was Thursday 3 December; it leads Friday's papers. Source: Hindu BusinessLine. |
+| 6 | India · Politics | Parliament clears three bills tying 33% women's reservation to redrawn seats (Rajya Sabha 177–65 on Thu 3 Dec); Lok Sabha grows to 850; 14 states must ratify. The vote was Thursday 3 December; it leads Friday's papers and the tile carries the date. Source: Hindu BusinessLine. |
 
 ## How it is built
 
@@ -40,9 +41,10 @@ that day, in any time zone):
 ## Tests (run by the builder)
 
 - `python3 ../gen_image.py` twice → identical sha256
-  (`4cb647c0b09f86da26bc4c8af9efb416936b5059c1b5938af72dcfcced0ea245`),
-  269,692 bytes.
-- `MAKEFUN_OUTPUT_DIR=<dir> python3 main.py` → exit 0, output byte-identical.
+  (`bf536c9b8e64c84e20813be34b9fc2bcb9384684ba0c1fb3fff3a2456275d1f9`),
+  271,685 bytes.
+- `MAKEFUN_OUTPUT_DIR=<dir> python3 main.py` → exit 0, output byte-identical
+  (also creates a missing output dir).
 - Negative: COM segment removed → exit 1, no output written.
 - Negative: COM segment corrupted → exit 1, no output written.
 
